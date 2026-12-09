@@ -1,0 +1,21 @@
+
+PALETA DE COLORES ACTUAL — COPIHUE EN FLOR
+
+
+1. FONDOS Y SUPERFICIES
+- Crema suave (Fondo general de la página):   #fdf8f5
+- Blanco puro (Fondo de la barra superior):   #ffffff
+- Rosado muy claro (Hover / fondo suave):     #fcebed
+
+2. IDENTIDAD Y ACENTOS (COPIHUE)
+- Rojo copihue principal (Título y botón activo): #c83e4d
+- Rojo copihue oscuro (Variante para contrastes):  #9e2a37
+
+3. TEXTOS Y LÍNEAS
+- Gris carbón (Texto principal y botones):    #231f20
+- Gris cálido (Textos secundarios/subtítulos): #5c5457
+- Borde arena suave (Líneas separadoras):     #eadfd9 
+
+4. COMPLEMENTARIOS (Para secciones futuras)
+- Verde hoja copihue (Progreso / estado positivo): #2d6a4f
+- Verde menta suave (Fondo de alertas positivas):  #e8f3ee

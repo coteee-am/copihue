@@ -1,18 +1,69 @@
-:root {
-  --color-primario: #c83e4d;   /* Rojo copihue */
-  --color-secundario: #2d6a4f; /* Verde hoja */
-  --color-fondo: #fdf8f5;      /* Crema suave */
-  --color-texto: #231f20;
-}
-
-* {
+/* 1. REINICIO BÁSICO DEL NAVEGADOR */
+*{
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
 body {
-  background-color: var(--color-fondo);
-  color: var(--color-texto);
-  font-family: system-ui, sans-serif;
+  background-color: #fdf8f5; /* Fondo general crema */
+  color: #231f20;            /* Color de texto principal */
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* 2. BARRA DE NAVEGACIÓN SUPERIOR */
+.topbar {
+  background-color: #ffffff;          /* Fondo de la barra */
+  border-bottom: 1px solid #eadfd9;   /* Línea separadora inferior */
+  padding: 1rem 2rem;
+  display: flex;                      /* Pone logo y menú en fila horizontal */
+  justify-content: space-between;     /* Empuja logo a la izquierda y menú a la derecha */
+  align-items: center;                /* Centra todo verticalmente */
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.logo h1 {
+  font-size: 1.4rem;
+  color: #c83e4d;                     /* Color del título Copihue en Flor */
+}
+
+/* 3. CONTENEDOR DE BOTONES Y ESTILO DE PESTAÑAS */
+.nav-tabs {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  background-color: transparent;
+  border: none;
+  padding: 0.55rem 1rem;
+  border-radius: 99px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #231f20;                     /* Color del texto de los botones */
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Efecto al pasar el mouse por encima */
+.nav-btn:hover {
+  background-color: #fcebed;          /* Fondo suave al pasar el cursor */
+  color: #c83e4d;                     /* Texto resaltado al pasar el cursor */
+}
+
+/* Botón de la sección activa */
+.nav-btn.activo {
+  background-color: #c83e4d;          /* Fondo del botón seleccionado */
+  color: #ffffff;                     /* Texto blanco del botón seleccionado */
+}
+
+.vista {
+  display: none !important;     
+  padding: 2rem;          
+}
+
+.vista.activa {
+  display: block !important;
 }

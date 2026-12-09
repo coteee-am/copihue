@@ -10,15 +10,38 @@
 </head>
 <body>
 
-  <header>
-    <h1>Copihue en Flor</h1>
-    <nav id="menu-principal">
-      <!-- Aquí pondrás tus botones de navegación -->
+  <header class="topbar">
+    <div class="logo">
+      <h1>Copihue en Flor</h1>
+    </div>
+
+    <nav id="menu-principal" class="nav-tabs">
+      <button class="nav-btn activo" data-vista="inicio">Inicio</button>
+      <button class="nav-btn" data-vista="ciclo">Ciclo y Motivación</button>
+      <button class="nav-btn" data-vista="higiene">Higiene y Cuidado</button>
+      <button class="nav-btn" data-vista="mitos">Mitos</button>
+      <button class="nav-btn" data-vista="comunidad">Comunidad</button>
     </nav>
   </header>
 
   <main id="contenido-principal">
-    <!-- Aquí irán tus secciones: Rutas, Fases, Higiene, Alertas, Mitos -->
+    <section id="vista-inicio" class="vista activa"> 
+      <h2>Bienvenida a copihue en flor</h2>
+      <p>aqui estara la portada de presentación</p>
+    </section>
+    
+    <section id="vista-ciclo" class="vista">
+      <h2>Ciclo y Motivación</h2>
+    </section>
+    <section id="vista-higiene" class="vista">
+      <h2>Higiene y Cuidado</h2>
+    </section>
+    <section id="vista-mitos" class="vista">
+      <h2>Mitos</h2>
+    </section>
+    <section id="vista-comunidad" class="vista">
+      <h2>Comunidad</h2>
+    </section>
   </main>
 
   <!-- Conexión a tus scripts (siempre en este orden: primero datos, luego lógica) -->
