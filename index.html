@@ -26,8 +26,25 @@
 
   <main id="contenido-principal">
     <section id="vista-inicio" class="vista activa"> 
-      <h2>Bienvenida a copihue en flor</h2>
-      <p>aqui estara la portada de presentación</p>
+      <div class="portada-tres-columnas"> 
+        <div class="portada-texto">
+          <span class="etiqueta-libre">Acceso 100% libre</span>
+          <h2>Copihue en Flor</h2>
+          <p class="descripcion-hero">
+            Una plataforma educativa, gratuita y sin barreras creada desde la experiencia escolar para comprender el ciclo menstrual en todas sus etapas. Aqui encontrarás información científica y cercana sobre hormonas, higiene, autocuidado, mitos y cómo el ciclo influye en la energía, estado de ánim y motivación diaria. Pensada para adolescentes que comienzan a conocer su cuerpo y abierta a todo su entorno.
+          </p>
+        </div>
+
+        <div class="portada-acciones">
+          <button class="btn-accion-grande secundario" onclick="document.querySelector('[data-vista=\'ciclo\']').click()">
+          Explorar ciclo
+          </button>
+          <button class="btn-accion-grande secundario" onclick="document.getElementById('bloque-encuesta').scrollIntoView({behavior: 'smooth'})">
+            Participar en encuesta
+          </button>
+        </div>
+
+      </div>
     </section>
     
     <section id="vista-ciclo" class="vista">
