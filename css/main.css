@@ -67,3 +67,37 @@ body {
 .vista.activa {
   display: block !important;
 }
+
+.portada-acciones {
+  display: flex;
+  flex-direction: column;
+  gap:0.75rem;
+}
+
+.btn-accion-grande.secundario {
+  background: #fcebed;
+  color: #830d3c;
+  border: 1.5px solid #faa9b2;
+  box-shadow: 0 6px 20px rgba(235,95,145, 0.22);
+  padding: 0.7rem 1.45rem;
+  border-radius: 99px;
+  font-size: 0.95rem;
+  width: 230px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1),
+              box-shadow 0.3s ease,
+              background 0.3s ease;
+
+}
+
+.btn-accion-grande.secundario:hover {
+  background: #ffffff; 
+  border-color: #c83e4d;
+  box-shadow: 0 6px 16px rgba(235,95,145,0.35);
+  transform: translateY(-3px) scale(1.02);
+}
+
+.btn-accion-grande.secundario:active {
+  transform: translateY(1px) scale(0.98);
+}
